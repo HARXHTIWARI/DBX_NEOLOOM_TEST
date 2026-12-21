@@ -1,0 +1,13 @@
+resources:
+  jobs:
+    orders-etl-job:
+      name: "Orders ETL Job"
+      tasks:
+        - task_key: run-etl
+          environment_key: default
+          spark_python_task:
+            python_file: "../src/orders_etl.py"
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "2"

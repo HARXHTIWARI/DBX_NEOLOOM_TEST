@@ -1,0 +1,8 @@
+bundle:
+  name: "orders-etl"
+include:
+  - resources/job-orders-etl.yml
+targets:
+  dev:
+    mode: development
+    default: true
