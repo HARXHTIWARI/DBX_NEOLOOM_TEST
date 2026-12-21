@@ -1,0 +1,13 @@
+resources:
+  jobs:
+    payments-etl-job:
+      name: "Payments ETL Job"
+      tasks:
+        - task_key: run-etl
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/payments_etl/entry.py
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "2"

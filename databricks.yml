@@ -1,0 +1,8 @@
+bundle:
+  name: payments-etl
+include:
+  - resources/job-payments-etl.yml
+targets:
+  dev:
+    mode: development
+    default: true
